@@ -14,6 +14,7 @@ import android.view.ViewGroup;
 
 import com.example.reactionreflexmaster.R;
 import com.example.reactionreflexmaster.core.BaseFragment;
+import com.example.reactionreflexmaster.screens.landing.LandingFragment;
 
 
 public class SplashFragment extends BaseFragment<SplashViewModel> {
@@ -34,7 +35,10 @@ public class SplashFragment extends BaseFragment<SplashViewModel> {
         super.onViewCreated(view ,savedInstanceState);
         viewModel = getViewModel(SplashViewModel.class);
         // TODO: Use the ViewModel
+
+        this.navigationHost.navigateTo(LandingFragment.newInstance(),false);
     }
+
 
     @NonNull
     @Override

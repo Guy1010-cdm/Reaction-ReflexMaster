@@ -27,7 +27,7 @@ public class RegisterFragment extends BaseFragment<RegisterViewModel> {
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
                              @Nullable Bundle savedInstanceState) {
-        return inflater.inflate(R.layout.fragment_splash, container, false);
+        return inflater.inflate(R.layout.fragment_register, container, false);
     }
 
     @Override
