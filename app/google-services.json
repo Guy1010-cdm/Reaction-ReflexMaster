@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1036421421836",
+    "project_id": "reaction-985d9",
+    "storage_bucket": "reaction-985d9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036421421836:android:67ae5ea2a1bc1238ac4729",
+        "android_client_info": {
+          "package_name": "com.example.reactionreflexmaster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4sveQtaTorre7nJYnjCFTewc_KWyPMZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
