@@ -58,6 +58,7 @@ public class LoginFragment extends BaseFragment<LoginViewModel> {
             @Override
             public void onChanged(User user){
                 navigationHost.navigateTo(HomeFragment.newInstance(),false);
+
             }
         });
     }

@@ -34,8 +34,8 @@ public class LandingFragment extends BaseFragment<LandingViewModel> {
         super.onViewCreated(view ,savedInstanceState);
         viewModel = getViewModel(LandingViewModel.class);
         // TODO: Use the ViewModel
-        btnToLogin=view.findViewById(R.id.btn_landing_to_login);
-        btnToReg=view.findViewById(R.id.btn_landing_to_register);
+        btnToLogin=view.findViewById(R.id.btnLandingLogin);
+        btnToReg=view.findViewById(R.id.btnLandingRegister);
 
         btnToLogin.setOnClickListener(new View.OnClickListener() {
             @Override
